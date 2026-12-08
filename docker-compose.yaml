@@ -24,6 +24,7 @@ services:
   storage:
     image: fsouza/fake-gcs-server:1.54
     container_name: storage
+    restart: unless-stopped
     # ports:
     #   - 8080:8080
     networks:

@@ -24,6 +24,7 @@ import { setupBulkSubmissionQueue } from './infrastructure/queues/bulkSubmission
 import { importSentences } from './lib/model/db/import-sentences'
 import { setupAuthRouter } from './auth-router'
 import { createProxyMiddleware } from 'http-proxy-middleware'
+import { storageProxyFilter } from './lib/storage-proxy-filter'
 
 const MAINTENANCE_VERSION_KEY = 'maintenance-version'
 const FULL_CLIENT_PATH = path.join(__dirname, '..', '..', 'web')
@@ -127,9 +128,11 @@ export default class Server {
 
       app.use('/api/v1', this.api.getRouter())
 
-      // Proxy /storage requests to the storage provider
+      // Proxy /storage requests to the storage provider. Only single-object
+      // downloads are let through; see lib/storage-proxy-filter.ts.
       app.use(
         '/storage',
+        storageProxyFilter,
         createProxyMiddleware({
           target: 'http://storage:8080/storage',
           // changeOrigin: true,
