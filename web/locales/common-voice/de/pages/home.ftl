@@ -1,13 +1,13 @@
 ## Home Page
 
-home-title = Das Common-Voice-Projekt ist eine Initiative von Mozilla, die dabei helfen soll, Geräten beizubringen, wie echte Menschen sprechen.
-default-tagline = Mozilla Common Voice ist eine Initiative, die dabei helfen soll, Geräten beizubringen, wie echte Menschen sprechen.
+home-title = Het Praoten-project is een initiatief van Mozilla om machines te helpen leren hoe echte mensen spreken.
+default-tagline = Praoten is een initiatief om machines te helpen leren hoe echte mensen spreken.
 home-cta = Mund aufmachen, Projekt unterstützen, mitarbeiten!
 wall-of-text-start = Sprache ist natürlich, Sprache ist menschlich. Deshalb sind wir davon fasziniert, brauchbare Technologien zur Spracherkennung für unsere Geräte zu erschaffen. Allerdings wird zur Entwicklung sprachbasierter Systeme eine sehr große Menge an Aufnahmen von gesprochener Sprache benötigt.
-wall-of-text-more-mobile = Der überwiegende Teil der von großen Unternehmen genutzten Daten ist für die Mehrheit der Menschen jedoch nicht zugänglich. Wir glauben, dass dadurch Innovation unterbunden wird. Aus diesem Grund haben wir das Projekt Common Voice ins Leben gerufen, ein Projekt, das dabei hilft, Spracherkennung für jeden zugänglich zu machen.
+wall-of-text-more-mobile = De meeste gegevens die door grote bedrijven worden gebruikt, zijn voor de meeste mensen niet beschikbaar. We denken dat dat innovatie belemmert. Daarom hebben we Project Praoten gestart, een project dat spraakherkenning voor iedereen beschikbaar helpt te maken.
 wall-of-text-more-desktop = Nun ist es an Ihnen! Helfen Sie uns, indem Sie Ihre Stimme spenden, eine gemeinfreie Sprachdatenbank aufzubauen, mit der jeder von nun an innovative Geräte- oder Webanwendungen erschaffen kann.<lineBreak></lineBreak>Lesen Sie einen Satz vor, um Geräten ein Verständnis davon zu geben, wie echte Menschen sprechen. Überprüfen Sie die Arbeit anderer, die bereits mitgewirkt haben, um die Qualität der Datenbasis zu steigern. Und das ist auch schon alles!
 wall-of-text-first = Sprache ist natürlich, Sprache ist menschlich. Deshalb haben wir großes Interesse daran, brauchbare Technologien zur Spracherkennung für unsere Geräte zu erschaffen. Allerdings wird zur Entwicklung sprachbasierter Systeme eine sehr große Menge an Aufnahmen von gesprochener Sprache benötigt.
-wall-of-text-second = Die meisten Daten, die von großen Unternehmen genutzt werden, sind der Mehrheit der Menschen nicht zugänglich. Dies behindert aus unserer Sicht die Innovation. Deswegen haben wir Common Voice ins Leben gerufen, ein Projekt, mit dessen Hilfe Stimmerkennung offen und für alle zugänglich wird.
+wall-of-text-second = De meeste gegevens die door grote bedrijven worden gebruikt, zijn voor de meeste mensen niet beschikbaar. We denken dat dat innovatie belemmert. Daarom hebben we Praoten gestart, een project dat helpt spraakherkenning voor iedereen open en toegankelijk te maken.
 show-wall-of-text = Mehr erfahren
 help-us-title = Helfen Sie uns beim Bestätigen von Sätzen!
 help-us-explain = Drücken Sie Play, hören Sie zu & sagen Sie uns: Wurde der folgende Satz korrekt ausgesprochen?
@@ -15,14 +15,14 @@ no-clips-to-validate = Sieht so aus, als gäbe es keine Aufzeichnungen mehr, die
 toggle-play-tooltip = Drücken Sie für Play/Stop { shortcut-play-toggle }
 speak-paragraph = Stimmen aufzunehmen ist ein wesentlicher Schritt beim Aufbau unseres Datensatzes – manche würden sogar sagen, es ist der, der am meisten Spaß macht.
 speak-goal-text = Aufgenommene Aufzeichnungen
-listen-paragraph = Das Bestätigen von Aufzeichnungen ist für die Mission von Common Voice ebenso wichtig. Hören Sie hin und helfen Sie uns, gemeinfreie Sprachdaten in guter Qualität bereitzustellen.
+listen-paragraph = Validatie van gedoneerde fragmenten is net zo belangrijk als de missie van Praoten. Luister eens en help ons kwalitatief hoogwaardige opensource-spraakgegevens te creëren.
 listen-goal-text = Bestätigte Aufzeichnungen
 hours-recorded = Erfasste Stunden
 hours-validated = Bestätigte Stunden
 voices-online = Sprecher aktuell online
 todays-progress = Heutiger Fortschritt
 help-reach-goal = Helfen Sie uns, { $goal } zu erreichen
-read-terms-q = Haben Sie unsere Nutzungsbedingungen gelesen?
+read-terms-q = Informatie over dit onderzoek en deze website
 ready-to-record = Sind Sie bereit, Ihre Stimme zu spenden?
 all-locales = Alle
 today = Heute
@@ -44,7 +44,7 @@ x-years-short =
 help-make-dataset = Helfen Sie uns, einen qualitativ hochwertigen, öffentlich zugänglichen Datensatz zu erstellen
 sign-up-account = Ein Konto erstellen
 email-subscription-title = Abonnieren Sie Neuigkeiten per E-Mail
-email-subscription-title-new = Abonnieren Sie Common-Voice-Newsletter, Zielerinnerungen und Fortschrittsmeldungen
+email-subscription-title-new = Registreer voor nieuwsbrieven van Praoten, herinneringen aan uw doelstellingen en updates over uw voortgang.
 
 ## Account Benefits
 
@@ -68,7 +68,7 @@ username-email-not-demographic = Ihr Benutzername und Ihre E-Mail-Adresse werden
 ## Landing
 
 welcome-staff = { $company }, Mitarbeiter von { $company }!
-help-contribute = Sie können beim Erstellen eines vielfältigen Open-Source-Datensatzes helfen, indem Sie ein Common-Voice-Profil erstellen und Ihre Stimme einbringen.
+help-contribute = U kunt een diverse, open-source gegevensset helpen bouwen door een Praoten-profiel te maken en uw stem te doneren.
 login-company = Anmelden / Registrieren mit { $company }-E-Mail-Adresse
 profile-not-required = Ein Profil ist für die Mitarbeit nicht notwendig, aber hilfreich
 read-more-about = Weitere Informationen über Common Voice
@@ -81,27 +81,27 @@ add-questions = Fragen hinzufügen <small>(kommt in Kürze)</small>
 review-questions = Fragen überprüfen
 transcribe-audio = Audio transkribieren <small>(kommt in Kürze)</small>
 press-and-stories = Presse und Geschichten
-community-and-languages = Gemeinschaft und Sprachen
+community-and-languages = Gemeenschap en varianten
 coming-soon = Erscheint in Kürze
 about-us = Über uns
-scripted-speech = VORBEREITETE REDE
+scripted-speech = VOORGELEZEN MATERIAAL
 spontaneous-speech = SPONTANE REDE
 
 ## MENU ITEMS TOOLTIPS
 
 about-menu-tooltip = Partnerschaften, Presse und Geschichten, Gemeinschaft und Sprachen
-about-us-menu-item-tooltip = Erfahren Sie mehr über die Mission und das Team hinter Common Voice.
+about-us-menu-item-tooltip = Lees meer over de missie en het team achter Praoten
 about-us-menu-item-aria-label = Optionsmenü „Über uns“
 partnerships-menu-item-tooltip = Werden Sie Partner
 press-and-stories-menu-item-tooltip = Besuchen Sie unser Blog oder schreiben Sie über uns
-community-and-languages-menu-item-tooltip = Entdecken Sie Sprachen, Gemeinschaften und Common Voice
+community-and-languages-menu-item-tooltip = Talen en gemeenschappen en Praoten ontdekken
 
 ## MENU ITEM ARIA LABELS
 
 about-us-menu-aria-label = Optionsmenü „Über“
-partnerships-menu-item-aria-label = Erfahren Sie mehr über Partnerschaften mit Common Voice
-press-and-stories-menu-item-aria-label = Greifen Sie auf Veröffentlichungen und Geschichten zu Common Voice zu
-community-and-languages-menu-item-aria-label = Entdecken Sie die Gemeinschaft und die von Common Voice unterstützten Sprachen
+partnerships-menu-item-aria-label = Meer over partnerschappen met Praoten
+press-and-stories-menu-item-aria-label = Persberichten en verhalen met betrekking tot Praoten benaderen
+community-and-languages-menu-item-aria-label = De door Praoten ondersteunde gemeenschap en talen verkennen
 
 ## NEW HOME PAGE KEYS
 
@@ -111,13 +111,13 @@ community-and-languages-menu-item-aria-label = Entdecken Sie die Gemeinschaft un
 hero-title = Technologie, die Ihre Sprache spricht
 # Text wrapped in <bold></bold> will be shown in bold font
 hero-subtitle-1 = <bold>Warum sollte KI nur für wenige Sprachen der Welt funktionieren?</bold>
-hero-subtitle-2 = Unsere Sprache ist unsere Geschichte, unsere Gemeinschaft, unsere Kultur. Erstellen wir die Datensätze, die wir in der Welt sehen wollen.
+hero-subtitle-2 = De regionale taal is niet alleen de taal van thuis, op de voetbalclub, van de buren en van de straat. Deze moet ook de digitale wereld in! Wat lokaal leeft, moet ook digitaal kunnen groeien.
 # icon is an arrow that points downwards
 get-started = Erste Schritte <icon><icon>
 
 ## Action items section
 
-action-items-section-title = Common Voice ist eine kostenlose Open-Source-Plattform zur von der Gemeinschaft geleiteten Datenerstellung
+action-items-section-title = Praoten is een gratis, opensourceplatform voor door de gemeenschap geleide gegevenscreatie
 action-items-section-subtitle = Jeder kann ihre Sprache erhalten, wiederbeleben und verbessern, indem er Text- und Sprachdatensätze teilt, erstellt und verwaltet.
 scripted-card-header = Geschriebene Sprache
 scripted-card-content = Lesen Sie Sätze in Ihrer Sprache laut vor und tragen Sie zum weltweit vielfältigsten Sprachdatensatz beim, an dem alle mitwirken können.
@@ -144,11 +144,11 @@ ask-mozilla-share-content = Haben Sie eine vorherige oder zukünftige Veranstalt
 # label for button
 ask-mozilla-share-action = Teilen Sie Ihre Veranstaltung
 download-contribution-certificate = Laden Sie Ihre Mitwirkungsbestätigung herunter
-download-contribution-certificate-content = Laden Sie ein Zertifikat für Ihre Veranstaltungen oder sich selbst herunter, wenn Sie zu Common Voice beigetragen haben – dies wäre mit Ihnen nicht möglich!
+download-contribution-certificate-content = Download een certificaat voor uw evenementen of uzelf als u aan Praoten hebt bijgedragen – dit is niet mogelijk zonder u!
 # label for button
 download-contribution-certificate-action = Holen Sie sich Ihr Zertifikat
 contribute-github = Auf GitHub mitwirken
-contribute-github-content = Dieses Projekt wäre ohne Menschen wie Sie nicht möglich. 🎉 Es gibt viele Möglichkeiten, um bei Common Voice mitzumachen – Sie müssen nicht programmieren können, um mitzumachen!
+contribute-github-content = Dit project zou niet mogelijk zijn zonder mensen zoals u. 🎉 Er zijn veel manieren om aan Praoten deel te  nemen – u hoeft niet te weten hoe u code moet schrijven om bij te dragen!
 # label for button
 contribute-github-action = Auf GitHub mitwirken
 
@@ -169,7 +169,7 @@ explore-datasets = Datensätze entdecken <icon></icon>
 
 get-involved-section-title = Unterstützen Sie offene, von der Gemeinschaft geleitete Datensätze
 read-sentences-link = Sätze vorlesen
-validate-readings-link = Sprachbeiträge überprüfen
+validate-readings-link = Voorgelezen zinnen controleren
 contribute-link = Zum Textkörper beitragen
 answer-questions-link = Fragen beantworten
 transcribe-answers-link = Antworten transkribieren

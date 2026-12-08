@@ -169,8 +169,9 @@ const LanguagesProvider = ({ children }: LanguagesProviderProps) => {
 
   useEffect(() => {
     if (userLocales.length === 0 && !languages?.isLoading) {
+      // The host decides the interface language, not the browser.
       const newUserLocales = negotiateLocales(
-        navigator.languages,
+        [DEFAULT_LOCALE, ...navigator.languages],
         languages.translatedLocales
       );
       setUserLocales(newUserLocales);

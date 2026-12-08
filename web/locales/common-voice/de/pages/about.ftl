@@ -1,10 +1,10 @@
 ## ABOUT US
 
-about-title = Warum Common Voice?
+about-title = Waarom Praoten?
 about-header-description-v2 =
-    <p>Common Voice ist ein öffentlich verfügbarer Sprachdatensatz, der durch Stimmen freiwilliger Mitwirkender auf der ganzen Welt geschaffen wird. Menschen, die Sprachanwendungen erstellen möchten, können den Datensatz verwenden, um Modelle für maschinelles Lernen zu trainieren.</p>
-    <p>Derzeit sind die meisten Sprachdatensätze im Besitz von Unternehmen, was Innovationen erstickt. Stimmdatensätze überrepräsentieren auch weiße, englischsprachige Männer. Das bedeutet, dass die sprachgesteuerte Technologie in vielen Sprachen überhaupt nicht funktioniert, und wo sie funktioniert, funktioniert sie möglicherweise nicht bei allen gleich gut. Wir möchten das ändern, indem wir Menschen überall mobilisieren, ihre Stimme zu teilen.</p>
-how-does-it-work-title-v2 = Wie funktioniert Common Voice?
+    <p>Praoten is een openbaar beschikbare spraakgegevensset, mogelijk gemaakt door de stemmen van vrijwillige donateurs over de hele wereld. Mensen die spraaktoepassingen willen bouwen, kunnen de gegevensset gebruiken om machine learning-modellen te trainen.</p>
+    <p>Momenteel zijn de meeste spraakgegevenssets eigendom van bedrijven, wat innovatie verstikt. Spraakgegevenssets bevatten ook een oververtegenwoordiging van witte, Engelstalige mannen. Dit betekent dat spraakgestuurde technologie voor veel talen helemaal niet werkt, en waar het wel werkt, presteert het mogelijk niet voor iedereen even goed. We willen dat veranderen door mensen overal te mobiliseren om hun stem te delen.</p>
+how-does-it-work-title-v2 = Hoe werkt Praoten?
 how-does-it-work-text = Wir crowdsourcen einen Open-Source-Datensatz von Stimmen. Spenden Sie Ihre Stimme, überprüfen Sie die Genauigkeit der Clips anderer Personen, und verbessern Sie den Datensatz für alle.
 
 ## How does it work section
@@ -15,14 +15,14 @@ about-localization-subtitle = Der Text der Website wird in diese Sprache überse
 about-sentence-collection-title = Satz-Sammlung
 about-sentence-collection-subtitle = Sätze werden gesammelt, damit Menschen diese laut vorlesen können.
 about-new-lang-title = Veröffentlichung einer neuen Sprache
-about-new-lang-subtitle = Wir veröffentlichen die Common-Voice-Website in dieser Sprache.
+about-new-lang-subtitle = We lanceren de Praoten-website in deze taal.
 about-voice-contrib-title = Beitragen von Stimmen
 about-voice-contrib-subtitle = Menschen kommen und spenden ihre Stimme.
 about-voice-validation-title = Stimmenüberprüfung
 about-voice-validation-subtitle = Andere Leute validieren diese Sprachclips.
 about-dataset-release-title = Veröffentlichung des Datensatzes
 about-dataset-release-subtitle = Wir veröffentlichen den Datensatz alle drei Monate.
-about-subscribe-text = Möchten Sie mit Common Voice in Kontakt bleiben?
+about-subscribe-text = In contact blijven met Praoten?
 about-speak = Sprechen
 about-speak-text = Mitwirkende zeichnen Sprachclips auf, indem sie aus einer Datenbank gespendeter Sätze lesen.
 about-listen-queue = Hör-Warteschlange
@@ -32,35 +32,35 @@ about-listen-text = Benutzer überprüfen die Richtigkeit der gespendeten Clips 
 about-is-it-valid = Ist der Clip korrekt?
 about-is-it-valid-text = Ein Sprachclip wird als „korrekt“ markiert, wenn ein Benutzer ihm eine Ja-Stimme gibt.
 about-yes-votes = ≥ 2 Ja-Stimmen
-about-yes-votes-text = Um in den Common-Voice-Datensatz aufgenommen zu werden, muss ein Sprachclip von zwei verschiedenen Benutzern geprüft werden.
+about-yes-votes-text = Om opgenomen te worden in de Praoten-gegevensset moet een fragment worden gevalideerd door twee afzonderlijke gebruikers.
 about-no-votes = ≥ 2 Nein-Stimmen
 about-no-votes-text = Wenn ein Benutzer einen Sprachclip ablehnt, kehrt er zur Warteschlange zurück. Wenn er ein zweites Mal abgelehnt wird, wird der Sprachclip in den Clip-Friedhof verschoben.
-about-dataset-new = Common-Voice-Datensatz
-about-dataset-new-text = Der Common-Voice-Datensatz enthält Hunderttausende von Sprachmustern, mit denen Entwickler Werkzeuge zur Spracherkennung erstellen können.
+about-dataset-new = Praoten-gegevensset
+about-dataset-new-text = De Praoten-gegevensset bevat honderdduizenden spraakfragmenten die ontwikkelaars spraakherkenningshulpmiddelen helpen bouwen.
 about-clip-graveyard = Clip-Friedhof
-about-clip-graveyard-text = Der Clip-Friedhof besteht aus Sprachclips, die nicht in den Common-Voice-Datensatz aufgenommen wurden. Der Clip-Friedhof steht wie der Datensatz zum Download zur Verfügung.
+about-clip-graveyard-text = Het Fragmentenkerkhof bestaat uit stemfragmenten die de Praoten-gegevensset niet hebben gehaald. Net als de gegevensset kan het Fragmentenkerkhof worden gedownload.
 about-get-involved = Mitmachen
 about-get-involved-text-2 =
-    Möchten Sie Common Voice noch besser machen?
-    Großartig! Kontaktieren Sie uns per E-Mail oder über die<discourseLink>Discourse</discourseLink>-Foren,
-    melden Sie Probleme mit der Website über <githubLink>GitHub</githubLink>
-    oder besuchen Sie unseren Community-Chat auf <matrixLink>Matrix</matrixLink>.
+    Wilt u helpen Praoten nog beter te maken?
+    Geweldig! Neem contact op via e-mail of <discourseLink>Discourse</discourseLink>-
+    forums, meld problemen met de website via <githubLink>GitHub</githubLink>, of doe
+    mee met de gemeenschapschat op <matrixLink>Matrix</matrixLink>.
 about-stay-in-touch = Wie bleibe ich in Kontakt?
 about-stay-in-touch-button = Registrieren
-about-stay-in-touch-text-1 = <emailFragment>Registrieren Sie sich bei unserer Mailingliste</emailFragment> an, um zu erfahren, wie Sie an Kampagnen, Veranstaltungen und Co-Design-Funktionen auf Common Voice teilnehmen können.
+about-stay-in-touch-text-1 = <emailFragment>Schrijf u in</emailFragment> voor onze e-maillijst om te leren hoe u kunt deelnemen aan campagnes, evenementen en gezamenlijke ontwerpfuncties op Praoten.
 about-stay-in-touch-text-2 = Sie können andere Menschen in den Mozilla-Sprachgemeinschaften treffen, indem Sie <discourseLink>Discourse</discourseLink> für aktuelle Gespräche oder <matrixLink>Matrix</matrixLink> für schnelle Ratschläge beitreten.
 about-nav-why-common-voice = Warum?
 about-nav-how-it-works = Wie?
 about-nav-partners = Partner
 about-nav-get-involved = Mitmachen
-about-nav-how-it-works-2 = Wie funktioniert Common Voice?
+about-nav-how-it-works-2 = Hoe werkt Praoten?
 about-nav-playbook = Erfahren Sie, wie Sie mitmachen können
 
 ## Community Playbook Content
 ## What is a language
 
-about-playbook-what-is-language = Was ist eine Sprache bei Common Voice?
-about-playbook-what-is-language-content-1 = Es gibt viele Möglichkeiten, sich Sprache vorzustellen. Für die Zwecke von Spracherkennungsmodellen schlägt Common Voice vor, sich auf „gegenseitige Verständlichkeit“ zu konzentrieren oder „können Sprecher dieser Sprache einander meistens verstehen, wenn sie es versuchen?“.
+about-playbook-what-is-language = Wat is een taal op Praoten?
+about-playbook-what-is-language-content-1 = Er zijn veel manieren om over taal na te denken. Ten behoeve van spraakherkenningsmodellen stelt Praoten voor om te focussen op ‘wederzijdse begrijpelijkheid’, of ‘kunnen sprekers van deze taal elkaar in het algemeen verstaan als ze dat proberen?’
 about-playbook-what-is-language-content-2 = Wir wollen, dass Sprachmodelle besser in der Lage sind, eine Vielzahl von Sprechern zu verstehen. Damit dies geschieht, muss ein Sprachdatensatz viele verschiedene Personen repräsentieren.
 about-playbook-what-is-language-content-3 = Einige Sprachen haben enorme Unterschiede in Grammatik, Vokabular und Aussprache. Aus diesem Grund führen wir 2022 <ctaLink>„Varianten“</ctaLink> ein. Dies gibt Gemeinschaften eine Möglichkeit, ihre Sprachen innerhalb des größeren Datensatzes zu unterscheiden.
 
@@ -71,10 +71,10 @@ about-playbook-how-add-language-content-1 = Überprüfen Sie zunächst, ob Ihre 
 about-playbook-how-add-language-translating-heading = Die Website übersetzen
 about-playbook-how-add-language-translating-content-1 = <translateVideoLink>Sehen Sie sich unsere Anleitung zur Verwendung von Pontoon an.</translateVideoLink>
 about-playbook-how-add-language-translating-content-2 =
-    Wir verwenden ein Mozilla-Werkzeug namens <pontoonLink>Pontoon</pontoonLink> für Übersetzungen. Ponton hat viele Sprachen,
-    aber wenn Ihre Sprache noch fehlt, können Sie <pontoonRequestLink>Ihre Sprache hinzufügen lassen</pontoonRequestLink>.
-    Um die Sprache dann im Common-Voice-Projekt verfügbar zu machen,
-    <githubRepoLink>fordern Sie die neue Sprache auf GitHub an</githubRepoLink>. <localizationFragment>Hier finden Sie weitere Informationen zur Übersetzung der Website</localizationFragment>.
+    We gebruiken een Mozilla-tool genaamd <pontoonLink>Pontoon</pontoonLink> voor vertalingen. Pontoon heeft veel talen,
+    maar als het die van u niet heeft, kunt u <pontoonRequestLink>verzoeken om uw taal toe te voegen</pontoonRequestLink>.
+    Om vervolgens de taal beschikbaar te maken voor het Praoten-project,
+    <githubRepoLink>vraagt u de nieuwe taal op GitHub aan</githubRepoLink>. <localizationFragment>Meer info over websitevertalingen</localizationFragment>.
 about-playbook-how-add-language-collecting-sentences-heading = Sätze sammeln
 about-playbook-how-add-language-collecting-sentences-content-1 = <sentenceCollectorVideo>Sehen Sie sich unsere Anleitung zur Verwendung des Satzsammlers an</sentenceCollectorVideo>.
 about-playbook-how-add-language-collecting-sentences-content-2 =
@@ -86,8 +86,8 @@ about-playbook-how-add-language-collecting-sentences-content-3 = <sentenceCollec
 ## How does localization work
 
 about-playbook-how-localize = Wie funktioniert die Lokalisierung der Website?
-about-playbook-how-localize-content-1 = Die Übersetzung der Common-Voice-Website erfolgt auf <strong>Pontoon</strong>.
-about-playbook-how-localize-content-2 = <pontoonAccountLink>Erstellen Sie ein Konto</pontoonAccountLink>, falls Sie noch keines haben. Wählen Sie dann Ihre Sprache <strong>(„Team“)</strong> und dann das Projekt <pontoonCvLink>Common Voice</pontoonCvLink>. Sie finden dort die zu übersetzenden Dateien. Klicken Sie auf eine, dann werden Wörter auf Englisch und ein Kästchen zum Übersetzen angezeigt.
+about-playbook-how-localize-content-1 = De vertaling van de Praoten-website gebeurt op <strong>Pontoon</strong>.
+about-playbook-how-localize-content-2 = <pontoonAccountLink>Maak een account aan</pontoonAccountLink> als u er nog geen hebt. Kies vervolgens uw taal <strong>(‘Team’)</strong> en kies vervolgens het project, <pontoonCvLink>Praoten</pontoonCvLink>. Er zullen bestanden zijn om te vertalen. Klik op een ervan, dan toont Pontoon woorden in het Engels en een vak om ze te vertalen.
 about-playbook-how-localize-content-3 = Die Übersetzung erfolgt aus dem Englischen, aber Sie können <strong>Vorschläge</strong> in anderen Sprachen sehen. Klicken Sie auf das Symbol <strong>Profil</strong>, dann auf den Link <strong>Einstellungen</strong> und fügen Sie alle Sprachen hinzu, die Sie sprechen. In der unteren rechten Ecke befindet sich eine Liste mit Übersetzungen namens <strong>Locales</strong>. Übersetzungen werden nach einem Tag auf der Website angezeigt.
 about-playbook-how-localize-content-4 = Die Website kann veröffentlicht werden, wenn sie zu 75 % fertiggestellt ist.
 about-playbook-how-localize-content-5 = Sehen Sie sich unser Erklärungsvideo zur Übersetzung an
@@ -96,7 +96,7 @@ about-playbook-how-localize-content-5 = Sehen Sie sich unser Erklärungsvideo zu
 
 about-playbook-how-add-sentences = Wie füge ich Sätze hinzu?
 about-playbook-how-add-sentences-content-1 = <strong>Satzsammler</strong> ist ein Werkzeug zum Sammeln und Validieren gemeinfreier Sätze. Sie müssen <scAccountLink>ein Konto erstellen</scAccountLink>. Fügen Sie dann Ihre Sprache zu Ihrem <strong>Profil</strong> hinzu. Sie können Sätze <strong>hinzufügen</strong> oder zuvor hinzugefügte Sätze <strong>überprüfen</strong>.
-about-playbook-how-add-sentences-content-2 = Sätze müssen von zwei Personen überprüft und akzeptiert werden, um in Common Voice aufgenommen zu werden. Richtlinien für Ihre Sprache erstellen Sie <languageGuidelinesLink>hier</languageGuidelinesLink>. Sätze müssen <licenseLink>gemeinfrei</licenseLink> und kürzer als 15 Wörter sein. Sie können den Eigentümer eines Textes bitten, ihn mithilfe unserer Verzichtserklärung unter <waiverLink>CC0</waiverLink> zu stellen, und uns an commonvoice@mozilla.com senden.
+about-playbook-how-add-sentences-content-2 = Zinnen moeten door twee mensen worden beoordeeld en geaccepteerd om te worden opgenomen. U maakt <languageGuidelinesLink>hier</languageGuidelinesLink> richtlijnen voor uw taal.
 about-playbook-how-add-sentences-content-3 = Sie können den <scraperLink>Satzextraktor</scraperLink> verwenden, um kurze Sätze aus Wikipedia zu beziehen.
 
 ## How to record quality
@@ -110,8 +110,8 @@ about-playbook-how-record-content-5 = <accuracyLink>Weitere Informationen zu Gen
 
 ## How to grow language
 
-about-playbook-how-grow-language = Wie können wir eine Sprache auf Common Voice effektiv wachsen lassen?
-about-playbook-how-grow-language-content-1 = Die Schaffung von Möglichkeiten für eine Vielzahl von Menschen, zu Common Voice beizutragen, sorgt dafür, dass der Datensatz so vielen Menschen wie möglich dient. Wir haben Ressourcen und Vorlagen erstellt, die Sie verwenden können!
+about-playbook-how-grow-language = Hoe kunnen we effectief een taal laten groeien op Praoten?
+about-playbook-how-grow-language-content-1 = Het creëren van kansen voor een diversiteit aan mensen om bij te dragen aan Praoten zorgt ervoor dat de gegevensset zoveel mogelijk mensen bedient. We hebben hulpbronnen en sjablonen gemaakt die u kunt gebruiken!
 about-playbook-how-grow-language-content-2 = Veranstaltungen
 about-playbook-how-grow-language-content-3 = Sie können Veranstaltungen durchführen, um Menschen beim Mitwirken zu unterstützen. Es ist leichter, als Sie denken. Sie könnten es online mit einem Videokonferenzwerkzeug tun, oder persönlich, wenn es sicher ist. <eventTemplate>Sehen Sie sich unsere Vorlagen und Ressourcen für laufende Veranstaltungen an.</eventTemplate>
 about-playbook-how-grow-language-content-4 = Soziale Medien
@@ -137,7 +137,7 @@ about-playbook-how-access-dataset-content-2 = Wenn Sie nach Werkzeugen zum Erste
 ## How are decisions made
 
 about-playbook-how-project-governance = Wie werden Projektentscheidungen getroffen?
-about-playbook-how-project-governance-content-1 = Mozilla Common Voice wird von einer vielfältigen Gemeinschaft von Aktivisten, Linguisten, Datenwissenschaftlern, Akademikern und Softwareentwicklern aus der ganzen Welt ermöglicht. Das Projekt wird von der Mozilla Foundation betreut.
+about-playbook-how-project-governance-content-1 = Mozilla Praoten wordt mogelijk gemaakt door een diverse gemeenschap van activisten, taalkundigen, gegevenswetenschappers, academici en software-engineers van over de hele wereld. Het project wordt beheerd door de Mozilla Foundation.
 about-playbook-how-project-governance-content-2 = Die Führung unseres Projekts basiert auf den Säulen:
 about-playbook-how-project-governance-content-3 = Datenschutz, Sicherheit und Transparenz.
 about-playbook-how-project-governance-content-4 = Mitwirkung der Gemeinschaft und Entscheidungsfindung.
@@ -145,9 +145,9 @@ about-playbook-how-project-governance-content-5 = Wert und Anerkennung.
 about-playbook-how-project-governance-content-6 = Gegenseitige Rechenschaftspflicht.
 about-playbook-how-project-governance-content-7 = <governanceLink>Lesen Sie mehr über unsere Führungsstruktur</governanceLink>
 
-## How is Common Voice funded
+## How is Praoten funded
 
-about-playbook-how-funded = Wie wird Common Voice finanziert?
-about-playbook-how-funded-content-1 = Common Voice ist ein Projekt der Mozilla Foundation, einer US 501c3. Das Projekt wird derzeit vollständig durch <philantropGrantLink>philanthropische Zuwendungen</philantropGrantLink>, sowie Spenden von Menschen aus der ganzen Welt finanziert.
+about-playbook-how-funded = Hoe wordt Praoten gefinancierd?
+about-playbook-how-funded-content-1 = Praoten is een project van de Mozilla Foundation, een US 501c3. Het project wordt momenteel volledig gefinancierd door <philantropicGrantLink>filantropische subsidies</philantropicGrantLink> en donaties van mensen over de hele wereld.
 about-playbook-how-funded-content-2 = Es kostet viel Geld, die Datensätze fortlaufend zu hosten und zu veröffentlichen, die Plattform zu verbessern und <africaMradiLink>Gemeinschaftsprogramme</africaMradiLink> zu betreiben.
-about-playbook-how-funded-content-3 = Wenn Sie oder Ihre Organisation das Projekt unterstützen möchte, können Sie an uns <donateLink>spenden</donateLink> oder sich unter <emailFragment>commonvoice@mozilla.com</emailFragment> an unser Partnerschaftsteam wenden.
+about-playbook-how-funded-content-3 = Als u of uw organisatie een wederkerige bijdrage wil doen aan het project, dan kunt u een <donateLink>donatie</donateLink> doen of contact opnemen met ons partnerteam via <emailFragment>wietse.de.vries@rug.nl</emailFragment>.

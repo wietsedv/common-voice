@@ -1,20 +1,20 @@
 ## Dashboard
 
-your-languages = Ihre Sprachen
+your-languages = Uw varianten
 toward-next-goal = Zum nächsten Ziel
 goal-reached = Ziel erreicht
-clips-you-recorded = Ihre aufgenommenen Aufzeichnungen
-clips-you-validated = Ihre überprüften Aufzeichnungen
-todays-recorded-progress = Heutiger Fortschritt bei aufgenommenen Aufzeichnungen auf Common Voice
-todays-validated-progress = Heutiger Fortschritt bei überprüften Aufzeichnungen auf Common Voice
+clips-you-recorded = Door u opgenomen zinnen
+clips-you-validated = Door u gevalideerde zinnen
+todays-recorded-progress = Aantal opgenomen zinnen vandaag
+todays-validated-progress = Aantal gevalideerde zinnen vandaag
 stats = Statistiken
 awards = Preise
 you = Sie
 everyone = Alle
-contribution-activity = Aktivität der Mitwirkenden
-top-contributors = Aktivste Mitwirkende
-recorded-clips = Aufgenommene Aufzeichnungen
-validated-clips = Überprüfte Aufzeichnungen
+contribution-activity = Deelnemersactiviteit
+top-contributors = Top deelnemers
+recorded-clips = Opgenomen zinnen
+validated-clips = Gevalideerde zinnen
 total-approved = Angenommene Aufzeichnungen
 overall-accuracy = Gesamtgenauigkeit
 set-visibility = Meine Sichtbarkeit einstellen
@@ -47,8 +47,8 @@ help-reach-hours-pluralized =
     }
 help-reach-hours-general-pluralized =
     { $hours ->
-        [one] Helfen Sie Common Voice mit einem persönlichen Ziel dabei, { $hours } Stunde in einer Sprache zu erreichen.
-       *[other] Helfen Sie Common Voice mit einem persönlichen Ziel dabei, { $hours } Stunden in einer Sprache zu erreichen.
+        [one] Help Praoten{ $hours } uurin een taal te bereiken met een persoonlijke doelstelling
+       *[other] Help Praoten{ $hours } uurin een taal te bereiken met een persoonlijke doelstelling
     }
 set-a-goal = Ein Ziel setzen
 cant-decide = Sie können sich nicht entscheiden?
@@ -117,9 +117,11 @@ how-many-per-day = Top! Wie viele Clips pro Tag?
 how-many-a-week = Top! Wie viele Clips pro Woche?
 which-goal-type = Möchten Sie Sprechen, Hören oder beides?
 receiving-emails-info =
-    Sie haben aktuell E-Mail wie Zielerinnerungen, meine Fortschrittsmeldungen
-    und Newsletter zu Common Voice abonniert
-not-receiving-emails-info = Aktuell erhalten Sie aufgrund Ihrer Einstellungen <bold>KEINE</bold> E-Mails wie Zielerinnerungen, Fortschrittsaktualisierungen und Newsletter zu Common Voice
+    U ontvangt momenteel e-mailberichten zoals herinneringen aan doelen, updates
+    over uw voortgang en nieuwsbrieven over Praoten
+not-receiving-emails-info =
+    Er is momenteel ingesteld dat u <bold>GEEN</bold> e-mailberichten zoals herinneringen aan doelen,
+    updates over uw voortgang en nieuwsbrieven over Praoten ontvangt
 n-clips-pluralized =
     { $count ->
         [one] { $count } Aufnahme

@@ -8,6 +8,7 @@ type Locale = {
 
 const LOCALES: Locale[] = [
   { code: 'nl', name: 'Nederlands', is_contributable: false },
+  { code: 'de', name: 'Deutsch', is_contributable: false },
   { code: 'act', name: 'Achterhoeks', is_contributable: true },
 
   { code: 'drt-NV', name: 'Drents: Noordenvelds', is_contributable: true },

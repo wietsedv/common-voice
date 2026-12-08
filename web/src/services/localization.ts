@@ -7,7 +7,13 @@ import { Flags } from '../stores/flags';
 import API from './api';
 import MessageOverwrites = Flags.MessageOverwrites;
 
-export const DEFAULT_LOCALE = 'nl';
+// The interface language is chosen by host name: German on German domains
+// (e.g. de.dev.proaten.nl or a future *.de domain), Dutch everywhere else.
+export function getDefaultLocale(hostname: string): string {
+  return hostname.startsWith('de.') || hostname.endsWith('.de') ? 'de' : 'nl';
+}
+
+export const DEFAULT_LOCALE = getDefaultLocale(window.location.hostname);
 
 export function negotiateLocales(
   locales: ReadonlyArray<string>,

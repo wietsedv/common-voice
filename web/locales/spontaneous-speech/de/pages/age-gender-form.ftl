@@ -16,9 +16,8 @@ thank-you-for-your-information = Vielen Dank für Ihre Information
 
 ## Gender dropdown
 
-male_masculine = Männlich
-female_feminine = Weiblich
-intersex = Intersexuell
-transgender = Transgender
+male_masculine = Man
+female_feminine = Vrouw
+intersex = Anders
 non-binary = Nicht-binär
 do_not_wish_to_say = Möchte ich nicht angeben

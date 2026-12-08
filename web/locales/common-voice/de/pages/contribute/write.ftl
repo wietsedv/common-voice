@@ -2,7 +2,7 @@
 
 write = Schreiben
 write-instruction = Fügen Sie <icon></icon> einen gemeinfreien Satz hinzu
-write-page-subtitle = Hier beigetragene Sätze werden zu einem öffentlich zugänglichen cc-0-lizenzierten Datensatz hinzugefügt.
+write-page-subtitle = Zinnen die hier zijn bijgedragen worden toegevoegd aan een openbaar beschikbare dataset.
 sentence =
     .label = Satz
 sentence-input-placeholder = Geben Sie hier Ihren gemeinfreien Satz ein
@@ -10,19 +10,17 @@ small-batch-sentence-input-placeholder = Geben Sie hier Ihre gemeinfreien Sätze
 citation-input-placeholder = Nennen Sie die Quelle Ihres Satzes (erforderlich)
 citation =
     .label = Zitat
-sc-write-submit-confirm =
-    Ich bestätige, dass dieser Satz <wikipediaLink>gemeinfrei</wikipediaLink> ist und
-    ich die Erlaubnis habe, ihn hochzuladen.
+sc-write-submit-confirm = Ik bevestig dat ik toestemming heb van de auteur om deze zin te uploaden.
 sc-review-write-title = Welche Sätze kann ich hinzufügen?
 sc-review-small-batch-title = So fügen Sie mehrere Sätze hinzu
-new-sentence-rule-1 = <noCopyright>Keine Urheberrechts</noCopyright>-Einschränkungen (<cc0>cc-0</cc0>)
+new-sentence-rule-1 = Toestemming van de auteur
 new-sentence-rule-2 = Weniger als 15 Wörter
 new-sentence-rule-3 = Verwendung korrekter Grammatik
 new-sentence-rule-4 = Verwendung korrekter Schreibweise und Zeichensetzung
 new-sentence-rule-5 = Keine Zahlen und Sonderzeichen
 new-sentence-rule-6 = Keine ausländischen Buchstaben
 new-sentence-rule-7 = Quellenangabe anfügen
-new-sentence-rule-8 = Idealerweise natürlich und aus der Alltagssprache (der Satz sollte leicht zu lesen sein)
+new-sentence-rule-8 = Makkelijk voor te lezen
 login-instruction-multiple-sentences = <loginLink>Melden Sie sich an</loginLink> oder <loginLink>registrieren Sie sich</loginLink>, um mehrere Sätze hinzuzufügen
 how-to-cite = Wie zitiere ich?
 how-to-cite-explanation-bold = Zitieren Sie mit einem URL-Link oder dem vollständigen Namen des Werks.
@@ -74,8 +72,8 @@ sentence-variant-select-multiple-variants = Allgemeine Sprache / mehrere Variant
 sc-bulk-upload-header = Laden Sie <icon></icon> gemeinfreie Sätze hoch
 sc-bulk-upload-instruction = Ziehen Sie Ihre Datei hierher oder <uploadButton>klicken Sie zum Hochladen</uploadButton>
 sc-bulk-upload-instruction-drop = Datei zum Hochladen hier ablegen
-bulk-upload-additional-information = Wenn Sie weitere Informationen zu dieser Datei angeben möchten, wenden Sie sich bitte an <emailFragment>commonvoice@mozilla.com</emailFragment>
-template-file-additional-information = Wenn Sie zusätzliche Informationen zu dieser Datei angeben möchten, die nicht in der Vorlage enthalten sind, wenden Sie sich bitte an <emailFragment>commonvoice@mozilla.com</emailFragment>
+bulk-upload-additional-information = Als u aanvullende informatie over dit bestand wilt verstrekken, neem dan contact op met <emailFragment>wietse.de.vries@rug.nl</emailFragment>
+template-file-additional-information = Als u aanvullende informatie over dit bestand wilt verstrekken die niet in de sjabloon is opgenomen, neem dan contact op met <emailFragment>wietse.de.vries@rug.nl</emailFragment>
 try-upload-again = Versuchen Sie es erneut, indem Sie Ihre Datei hierher ziehen
 try-upload-again-md = Hochladen erneut versuchen
 select-file = Datei auswählen
@@ -86,13 +84,11 @@ maximum-file-size = Maximale Dateigröße: 25 MB
 what-needs-to-be-in-file = Was muss in meiner Datei enthalten sein?
 what-needs-to-be-in-file-explanation = Bitte überprüfen Sie unsere <templatFileLink>Vorlagen-Datei</templatFileLink>. Ihre Sätze sollten urheberrechtsfrei (CC0 oder Originalarbeit des Einreichenden) sein, klar, grammatikalisch korrekt und leicht zu lesen. Eingereichte Sätze sollten in etwa 10-15 Sekunden zu lesen sein und sollten keine Zahlen, Eigennamen und Sonderzeichen enthalten.
 upload-progress-text = Hochladen läuft…
-sc-bulk-submit-confirm =
-    Ich bestätige, dass diese Sätze <wikipediaLink>gemeinfrei</wikipediaLink> sind und
-    ich die Erlaubnis habe, sie hochzuladen.
+sc-bulk-submit-confirm = Ik bevestig dat ik toestemming heb om deze zinnen te uploaden.
 bulk-upload-success-toast = Mehrere Sätze hochgeladen
 bulk-upload-failed-toast = Hochladen fehlgeschlagen, bitte erneut versuchen.
 bulk-submission-success-header = Vielen Dank, dass Sie mehrere Sätze beigetragen haben!
-bulk-submission-success-subheader = Sie helfen Common Voice, unsere täglichen Satzziele zu erreichen!
+bulk-submission-success-subheader = U helpt Praoten onze dagelijkse zinsdoelen te bereiken!
 upload-more-btn-text = Weitere Sätze hochladen?
 file-invalid-type = Ungültige Datei
 file-too-large = Die Datei ist zu groß

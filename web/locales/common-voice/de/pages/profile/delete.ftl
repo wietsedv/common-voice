@@ -1,12 +1,12 @@
 ## Profile Delete
 
-delete-q = Sollen Ihre Stimmaufzeichnungen ebenfalls gelöscht werden, oder wäre es Ihnen lieber, wenn diese im Common-Voice-Datensatz verblieben?
+delete-q = Wilt u ook dat uw spraakopnamen worden verwijderd, of wilt u deze in onze gegevensset behouden?
 keep = Erhalten
 remove = Löschen
-keep-info = Ihre anonymen Stimmaufzeichnungen verbleiben im Common-Voice-Datensatz. Nachdem Sie Ihr Profil gelöscht haben, können Sie die Löschung Ihrer Aufzeichnungen aus dem Datensatz nicht mehr beantragen.
+keep-info = Uw anonieme spraakopnamen blijven in de gegevensset aanwezig. Zodra u uw profiel verwijdert, kunt u geen verzoek meer indienen om uw opnamen uit de gegevensset te verwijderen.
 remove-info = Wir werden Ihre Anfrage zur Löschung Ihrer Stimmaufzeichnungen aus dem Datensatz prüfen. Wenn Ihrer Anfrage stattgegeben wird, kontaktieren wir diejenigen, die den Datensatz heruntergeladen haben, und fordern diese auf, Ihre Aufzeichnungen ebenfalls zu entfernen.
 why-delete-recordings =
-    Common-Voice-Aufnahmen werden von Akademikern, kleinen Unternehmen und Enthusiasten zur Spracherkennung verwendet, um öffentlich verfügbare Ressourcen wie Sprachmodelle zu trainieren und zu erweitern.
+    Opnamen worden gebruikt door academici, kleine bedrijven en liefhebbers van spraakherkenning om te helpen bij het trainen en ontwikkelen van vrij beschikbare bronnen, zoals spraakmodellen.
     
-    Können Sie uns mitteilen, warum Sie Ihre Aufnahmen löschen möchten?
+    Kunt u ons laten weten waarom u uw opnamen wilt laten verwijderen?
 profile-form-delete = Profil löschen

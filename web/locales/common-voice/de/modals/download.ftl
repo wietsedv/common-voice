@@ -5,5 +5,5 @@ download-helpus = Helfen Sie uns, eine Gemeinschaft rund um sprachbasierte Techn
 download-form-email =
     .label = E-Mail-Adresse eingeben
     .value = Vielen Dank, wir melden uns.
-download-back = Zurück zu Common-Voice-Datensätzen
+download-back = Terug naar gegevenssets
 download-no = Nein, danke

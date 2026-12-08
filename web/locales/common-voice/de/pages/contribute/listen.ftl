@@ -1,10 +1,10 @@
 listen = Hören
 listen-subtitle = Helfen Sie uns, Stimmen zu bestätigen
-listen-instruction = <playIcon></playIcon>{ $actionType } - Wurde der Satz korrekt ausgesprochen?
+listen-instruction = { $actionType } <playIcon></playIcon> Is de zin volledig en verstaanbaar uitgesproken?
 listen-again-instruction = Gut so! <playIcon></playIcon> Machen Sie einfach weiter, wenn Ihnen danach ist
 listen-3rd-time-instruction = Zwei erledigt, <playIcon></playIcon> weiter so!
 listen-last-time-instruction = <playIcon></playIcon> Einmal noch!
-listen-empty-state = Es gibt aktuell keine Aufzeichnungen – laden Sie die Seite neu oder versuchen Sie es später erneut.
+listen-empty-state = Er zijn in deze variant geen fragmenten meer die gecontroleerd hoeven te worden…
 listen-empty-state-variants = Ihre Sprachvariante hat möglicherweise keine Clips mehr! Wenn Sie sich wohl fühlen, können Sie Ihre Einstellungen ändern, um andere Sätze in Ihrer Sprache zu sehen.
 listen-loading-error =
     Wir konnten für Sie keine Audioclips zum Anhören abrufen.
@@ -13,7 +13,7 @@ listen-abort-title = Überprüfung der Aufzeichnungen abschließen?
 listen-abort-cancel = Überprüfung fortsetzen
 listen-abort-confirm = Überprüfung abschließen
 # Menu item
-validate-readings = Sprachbeiträge überprüfen
+validate-readings = Zinnen Luisteren
 # text wrapped in <small></small> will be shown in a smaller font size
 validate-readings-coming-soon = Sprachbeiträge überprüfen (kommt in Kürze)
 

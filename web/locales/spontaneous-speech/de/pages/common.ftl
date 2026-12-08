@@ -40,7 +40,7 @@ validate = Überprüfen
 not-found-page-header = Nicht gefunden
 not-found-page-content = Die Seite, die Sie suchen, wurde nicht gefunden.
 # Privacy and Terms checkbox
-accept-privacy-and-terms = Ich stimme den <termsLink>Bedingungen</termsLink> und der <privacyLink>Datenschutzerklärung</privacyLink> von Common Voice zu
+accept-privacy-and-terms = Ik ga akkoord met de <termsLink>Voorwaarden</termsLink> en <privacyLink>Privacyverklaring</privacyLink>
 # Locales
 bsy = Sabah-Bisaya
 cdo = Fuzhou

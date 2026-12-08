@@ -2,7 +2,7 @@
 
 welcome-to-spontaneous-speech = Willkommen bei Spontane Sprache
 # <br></br> represents a newline break
-wall-of-text = Common Voice startet eine zweite Plattform, die sich auf das Sammeln von organischer, spontaner, ungeschriebener Sprache konzentriert. Dies wird vielen Gemeinschaften helfen, Daten schneller zu sammeln, und ist außerdem nützlich für Datenwissenschaftler und Entwickler.
+wall-of-text = Praoten lanceert een tweede platform gericht op het verzamelen van organische, spontane spraak zonder script. Dit helpt veel gemeenschappen om sneller gegevens te verzamelen, en is nuttig voor gegevenswetenschappers en ontwikkelaars.
 why-spontaneous-speech = Warum wir diesen Prototypen von Spontane Sprache entwickelt haben
 # text wrapped with <mark></mark> will have a light red background
 why-card-1-text = Nützlich für <mark>organische Sprachkontexte</mark> und Anwendungsfälle (z.&thinsp;B. wenn Sie möchten, dass die Spracherkennung mit Personen funktioniert, die ungeschrieben und umgangssprachlich sprechen)
@@ -28,9 +28,9 @@ data-bubble-title = <mark>Daten</mark>
 data-bubble-subtitle = Wir veröffentlichen den Datensatz in regelmäßigen Abständen
 contact-us = Kontakt
 contact-us-title = Sind Sie an Mitarbeit bei diesem Projekt oder an einer Partnerschaft mit uns interessiert?
-contact-us-email = E-Mail-Adresse: <emailFragment>commonvoice@mozilla.com</emailFragment>
-signup-form-title = Sind Sie bereits in unserer Beta-Testgruppe für das Projekt Spontane Sprache von Common Voice?
-signup-terms = Indem Sie auf „Einen Link an meine E-Mail-Adresse senden“ klicken, stimmen Sie unseren <termsLink>Nutzungsbedingungen</termsLink> und der <privacyLink>Datenschutzerklärung</privacyLink> zu und dass Mozilla Ihnen E-Mails mit Informationen zur Teilnahme an der Beta-Version senden darf Testen für das Projekt Spontane Sprache von Common Voice.
+contact-us-email = Stuur een e-mailbericht aan: <emailFragment>wietse.de.vries@rug.nl</emailFragment>
+signup-form-title = Neemt u al deel aan onze Beta-testgroep voor het Spontane spraak-project van Praoten?
+signup-terms = Door op ‘Een koppeling naar mijn e-mailadres verzenden’ te klikken, gaat u akkoord met onze <termsLink>Servicevoorwaarden</termsLink> en ons <privacyLink>Privacybeleid</privacyLink>, en met het feit dat Mozilla u informatie per e-mail verstuurt over hoe u kunt deelnemen aan Betatesten voor het Spontane spraak-project van Praoten.
 signup-input-placeholder = E-Mail-Adresse eingeben
 signup-button-value = Einen Link an meine E-Mail-Adresse senden
 footer-text-privacy = <privacyLink>Datenschutz</privacyLink>

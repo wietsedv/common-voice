@@ -64,7 +64,7 @@ review-error = Beim Überprüfen dieses Satzes ist ein Fehler aufgetreten
 review-error-rate-limit-exceeded = Sie sind zu schnell. Bitte nehmen Sie sich einen Moment Zeit, um den Satz auf Richtigkeit zu überprüfen.
 # SENTENCE-COLLECTOR-REDIRECT PAGE
 sc-redirect-page-title = Wir nehmen einige wichtige Änderungen vor
-sc-redirect-page-subtitle-1 = Der Satzsammler zieht auf die Kern-Common-Voice-Plattform um. Sie können jetzt auf einen Satz Common Voice <writeURL>schreiben</writeURL> oder einzelne Sätze <reviewURL>überprüfen</reviewURL>.
+sc-redirect-page-subtitle-1 = De Sentence Collector verhuist naar de kern van het Praoten-platform. U kunt nu een zin <writeURL>schrijven</writeURL> of inzendingen van losse zinnen <reviewURL>beoordelen</reviewURL> op Praoten.
 sc-redirect-page-subtitle-2 = Stellen Sie uns Fragen auf <matrixLink>Matrix</matrixLink>, <discourseLink>Discourse</discourseLink> oder per <emailLink>E-Mail</emailLink>.
 # menu item
 review-sentences = Sätze überprüfen

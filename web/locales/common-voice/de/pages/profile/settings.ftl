@@ -3,6 +3,6 @@
 manage-subscriptions = Abonnements verwalten
 manage-email-subscriptions = E-Mail-Abonnements verwalten
 email-already-used = E-Mail-Adresse wird bereits durch ein anderes Konto verwendet
-add-language = Sprache hinzufügen
+add-language = Variant toevoegen
 change-email-setings = Ändern Sie Ihre E-Mail-Adresse über die Einstellungen unter Anmeldeidentität
-email-change-information = Um Ihre E-Mail-Adresse zu ändern, senden Sie uns eine E-Mail an <emailFragment>commonvoice@mozilla.com</emailFragment>
+email-change-information = Stuur ons een e-mailbericht naar <emailFragment>wietse.de.vries@rug.nl</emailFragment> om uw e-mailadres te wijzigen of te bewerken

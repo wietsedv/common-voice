@@ -1,6 +1,6 @@
 # GUIDELINES PAGE
 guidelines-header = Leitfaden für Mitwirkende
-guidelines-header-subtitle = Verstehen Sie, wie Sie Sätze und Audioclips zum Common-Voice-Datensatz beitragen und bewerten können
+guidelines-header-subtitle = Leer hoe u zinnen en audiofragmenten aan de gegevensset kunt bijdragen en valideren
 voice-collection = Stimmensammlung
 sentence-collection = Satz-Sammlung
 question-collection = Fragensammlung
@@ -24,7 +24,7 @@ varying-pronunciations-explanation-2 = Wenn Sie hingegen der Meinung sind, dass 
 varying-pronunciations-example = Die Route war unklar.
 varying-pronunciations-tip-1 = [Im kanadischen Englisch könnte „route“ wie „rowt“ klingen]
 varying-pronunciations-tip-2 = [Im britischen Englisch könnte es wie „root“ klingen]
-offensive-content-explanation = Sätze werden durch einen Moderationsprozess der Gemeinschaft überprüft, der jedoch nicht perfekt ist. Wenn Sie einen Satz sehen oder hören, der Sie beleidigt oder verärgert – zum Beispiel, weil er gegen unsere <participationGuidelines>Richtlinien für das Mitwirken in der Community</participationGuidelines> verstößt – verwenden Sie bitte die Schaltfläche in der Benutzeroberfläche. Sie können uns auch unter <emailFragment>commonvoice@mozilla.com</emailFragment> kontaktieren.
+offensive-content-explanation = Zinnen worden beoordeeld via een controleproces door de gemeenschap, maar dit proces is niet perfect. Als u een zin ziet of hoort die u beledigt of van streek maakt – bijvoorbeeld omdat deze in strijd is met onze <participationGuidelines>richtlijnen voor deelname aan de gemeenschap</participationGuidelines> – gebruik dan de "Rapporteren"-knop. U kunt ook contact met ons opnemen via <emailFragment>wietse.de.vries@rug.nl</emailFragment>.
 misreadings-explanation-1 = Es ist wichtig, alle Wörter auf der Seite richtig zu lesen. Überprüfen Sie beim Hören sehr genau, ob das Aufgenommene auch das Geschriebene ist; lehnen Sie den Satz ab, wenn Wörter hinzugefügt, zusammengezogen oder ausgelassen wurden.
 misreadings-explanation-2 = Sehr häufige Fehler sind:
 misreadings-explanation-3 = Fehlendes „Ein“ oder „Der“ zu Beginn der Aufzeichnung.
@@ -39,7 +39,7 @@ misreadings-example-4 = Die Hummel flog vorbei.
 misreadings-tip-1 = [Sollte „Wir gehen“ heißen]
 misreadings-tip-2 = [Im Originaltext ist kein „einen“]
 misreadings-tip-3 = [Nicht übereinstimmender Inhalt]
-background-noise-explanation = Sie müssen jedes Wort der Aufnahme hören können. Wir möchten, dass Algorithmen des maschinellen Lernens mit einer Vielzahl von Hintergrundgeräuschen umgehen können, und sogar relativ laute Geräusche oder leise Hintergrundmusik können akzeptiert werden, vorausgesetzt, sie verhindern nicht, dass Sie den gesamten Text hören. Knistern oder Unterbrechungen, die verhindern, dass Sie den Text hören, bedeutet, dass Sie den Clip ablehnen sollten.
+background-noise-explanation = U moet elk woord van de opname kunnen horen. We willen dat spraakherkenningssystemen een verscheidenheid aan achtergrondgeluiden kunnen verwerken, en zelfs relatief harde geluiden of zachte achtergrondmuziek kunnen worden geaccepteerd, op voorwaarde dat ze u er niet van weerhouden om de hele tekst te horen. Gekraak of ‘wegvallen’, waardoor u de tekst niet hoort, betekent dat u het fragment moet weigeren.
 background-noise-example-1 = Die großen Einsatzfahrzeuge der Feuerwehr.
 background-noise-example-2 = [Niesen] Die großen Einsatzfahrzeuge der [Husten] Feuerwehr.
 background-noise-example-3 = Die großen Einsatzfahrzeug [Husten] der Feuerwehr.
@@ -53,7 +53,7 @@ volume-explanation = Es wird natürliche Schwankungen in der Lautstärke zwische
 reader-effects-explanation = Die meisten Aufnahmen stammen von Menschen, die mit ihrer natürlichen Stimme sprechen. Sie können gelegentliche, nicht standardmäßige Aufnahmen akzeptieren, die gerufen, geflüstert oder offensichtlich mit einer „dramatischen“ Stimme geliefert werden. Bitte lehnen Sie gesungene Aufnahmen und solche mit einer computergenerierten Stimme ab.
 just-unsure-explanation = Wenn Sie auf etwas stoßen, das diese Richtlinien nicht abdecken, stimmen Sie bitte nach bestem Wissen und Gewissen ab. Wenn Sie sich wirklich nicht entscheiden können, verwenden Sie die Überspringen-Schaltfläche und fahren Sie mit der nächsten Aufnahme fort.
 still-have-questions = Haben Sie immer noch Fragen?
-contact-common-voice = Kontaktieren Sie das Common-Voice-Team
+contact-common-voice = Neem contact op met het ons
 
 ## Sentence collection nav ids
 
@@ -65,7 +65,7 @@ sentence-domain = Thema des Satzes
 
 ## Sentence collection sidebar content
 
-public-domain-explanation-1 = Es ist sehr wichtig, dass alle Textsätze <publicDomain>gemeinfrei</publicDomain> (<cc0>cc0</cc0>) sind, da der Common-Voice-Datensatz unter einer cc0-Lizenz steht. Laden Sie einen Satz nur hoch, wenn Sie sicher sind, und fügen Sie immer das relevante Zitat hinzu.
+public-domain-explanation-1 = Het is heel belangrijk dat alle tekstzinnen <publicDomain>publiek domein</publicDomain> (<cc0>cc0</cc0>) zijn, aangezien de Praoten-dataset wordt uitgegeven onder een cc0-licentie. Upload een zin alleen als u hier zeker van bent en voeg altijd de relevante bronvermelding toe.
 public-domain-explanation-2 = Die besten Sätze, um eine nützliche Spracherkennungs-Engine zu entwickeln, sind umgangssprachlicher, moderner Sprachgebrauch. Einige Ideen, die Ihnen helfen, Sätze zu erzeugen, sind;
 public-domain-explanation-3 = Bilden Sie moderne, umgangssprachliche Sätze selbst oder mit Ihren Freunden oder Ihrer Sprachgemeinschaft – zum Beispiel durch einen „Write-a-thon“
 public-domain-explanation-4 = Kontaktieren Sie Schriftsteller, Dramatiker oder Drehbuchautoren und fragen Sie, ob diese einen kleinen Teil ihrer Werke gemeinfrei machen würden
@@ -73,11 +73,11 @@ public-domain-explanation-5 = Suchen Sie nach Texten, für die das Urheberrecht 
 public-domain-explanation-6 = Wenden Sie sich an Regierungen, gemeinnützige Unternehmen oder Medienorganisationen, um zu erfahren, ob deren Webinhalte, Berichte oder andere Inhalte gemeinfrei sein können
 citing-sentences-explanation-1 = Es ist wichtig, Zitate einzufügen, damit wir überprüfen können, ob Sätze gemeinfrei sind und keine urheberrechtliche Einschränkung besteht.
 citing-sentences-subheader-websites = Websites
-citing-sentences-subheader-websites-explanation = Sie könnten die Website angeben, z.&thinsp;B. „Common Voice – https://commonvoice.mozilla.org/“
+citing-sentences-subheader-websites-explanation = U kunt de website opnemen, bijvoorbeeld ‘Praoten - https://commonvoice.mozilla.org/’
 citing-sentences-subheader-academic-reference = Akademische Zitierweise
 citing-sentences-subheader-academic-reference-explanation =
-    Sie könnten den akademischen Zitierstil verwenden, z.B. den Harvard-Style
-    „Mozilla (2021) Common Voice. Abrufbar unter https://commonvoice.mozilla.org/ (Zugriff: 15. September 2021)“
+    U kunt een academische referentiestijl gebruiken, bijvoorbeeld Harvard-stijl
+    ‘Mozilla (2021) Praoten. Beschikbaar op https://commonvoice.mozilla.org/ (Benaderd: 15 september 2021)’
 citing-sentences-subheader-offline-sources = Offline-Quellen
 citing-sentences-subheader-offline-sources-explanation =
     Für gemeinfreie Texte, die nicht online verfügbar sind, können Sie den akademischen Zitierstil verwenden
@@ -108,7 +108,7 @@ adding-sentences-subheader-special-characters-explanation-1 =
     Zum Beispiel ist „ж“ ein Buchstabe im russischen Alphabet, wird aber nie auf Englisch verwendet und sollte es auch in keinem englischen Quelltext verwendet werden.
 adding-sentences-subheader-special-characters-explanation-2 = Sprachen können beim Übersetzen ihre eigenen Validierungsregeln mit zusätzlichen Anforderungen haben. Wenn für eine Sprache keine spezifische Überprüfungsdatei vorhanden ist, werden die englischen Regeln für Mitwirkende angezeigt.
 adding-sentences-subheader-offensive-content = Anstößige Inhalte
-adding-sentences-subheader-offensive-content-explanation = Wenn der Satz beleidigend oder verstörend ist – zum Beispiel wegen seines expliziten Inhalts oder einer anderen Verletzung unserer <communityGuidelines>Richtlinien für das Mitwirken in der Gemeinschaft</communityGuidelines> – sollten Sie den Satz ablehnen. Sie können uns auch unter <emailFragment>commonvoice@mozilla.com</emailFragment> kontaktieren, um das Problem zu eskalieren.
+adding-sentences-subheader-offensive-content-explanation = Als de zin aanstootgevend of verontrustend is – bijvoorbeeld vanwege expliciete inhoud of een andere schending van onze <communityGuidelines>richtlijnen voor deelname aan de gemeenschap</communityGuidelines> – moet u de zin afwijzen. U kunt ook contact met ons opnemen via <emailFragment>wietse.de.vries@rug.nl</emailFragment> om het probleem te escaleren.
 reviewing-sentences-explanation-1 = Wenn der Satz die genannten Kriterien erfüllt, klicken Sie auf die Schaltfläche „Ja“.
 reviewing-sentences-explanation-2 = Wenn der Satz die genannten Kriterien nicht erfüllt, klicken Sie auf die Schaltfläche „Nein“.
 reviewing-sentences-explanation-3 = Wenn Sie sich bei dem Satz nicht sicher sind, können Sie ihn auch überspringen und zum nächsten übergehen.
@@ -145,4 +145,4 @@ offensive-content-sensitive-information-explanation-explanation-2 = Fragen, die 
 offensive-content-sensitive-information-explanation-explanation-3 = Fragen, die dazu führen könnten, dass jemand sensible und potenziell auslösende Antworten antwortet
 example-questions-subheader = Beispielfragen
 example-questions-explanation-1 = Sie können in dieser Tabelle <examplePromptsLink>120 Beispielfragen finden.</examplePromptsLink>
-example-questions-explanation-2 = Wenn Sie eine Tranche von Fragen zur Aufnahme einreichen möchten, können Sie <githubLink>das über unseren GitHub</githubLink> tun oder Ihre Liste per E-Mail an <emailFragment>commonvoice@mozilla.com</emailFragment> senden
+example-questions-explanation-2 = Als u een reeks vragen voor opname wilt indienen, kunt u <githubLink>dit doen via onze GitHub</githubLink> of uw lijst e-mailen naar <emailFragment>wietse.de.vries@rug.nl.</emailFragment>

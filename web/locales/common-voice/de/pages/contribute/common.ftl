@@ -9,10 +9,10 @@ clips-with-count-pluralized =
         [one] <bold>{ $count }</bold> Aufzeichnung
        *[other] <bold>{ $count }</bold> Aufzeichnungen
     }
-goal-help-recording = Sie haben Common Voice geholfen, <goalPercentage></goalPercentage> des heutigen Aufzeichnungsziels von { $goalValue } zu erreichen!
-goal-help-validation = Sie haben Common Voice geholfen, <goalPercentage></goalPercentage> des heutigen Bestätigungsziels von { $goalValue } zu erreichen!
+goal-help-recording = U hebt Praoten geholpen <goalPercentage></goalPercentage> van het dagelijkse doel van { $goalValue } opnamen te bereiken!
+goal-help-validation = U hebt Praoten geholpen <goalPercentage></goalPercentage> van het dagelijkse doel van { $goalValue } validaties te bereiken!
 contribute-more = Bereit { $count } weitere zu machen?
-speak-empty-state = Für diese Sprache gibt es keine Sätze mehr, die aufgenommen werden könnten…
+speak-empty-state = Er zijn in deze variant geen fragmenten meer die opgenomen hoeven te worden…
 no-sentences-for-variants = Ihre Sprachvariante hat möglicherweise keine Sätze mehr! Wenn Sie sich wohl fühlen, können Sie Ihre Einstellungen ändern, um andere Sätze in Ihrer Sprache zu sehen.
 speak-empty-state-cta = Sätze beitragen
 speak-loading-error =
@@ -24,15 +24,15 @@ keep-track-profile = Verfolgen Sie Ihren Fortschritt mit einem Profil
 login-to-get-started = Melden Sie sich an oder registrieren Sie sich, um loszulegen
 target-segment-first-card = Sie tragen zu unserem ersten Zielsegment bei
 target-segment-generic-card = Sie tragen zu einem Zielsegment bei
-target-segment-first-banner = Helfen Sie dabei, das erste Zielsegment von Common Voice in { $locale } zu erstellen
+target-segment-first-banner = Help bij het maken van het eerste doelsegment in het { $locale } van Praoten
 target-segment-add-voice = Fügen Sie Ihre Stimme hinzu
 target-segment-learn-more = Weitere Informationen
 change-preferences = Einstellungen ändern
-login-signup = Anmelden / Registrieren
+login-signup = Inloggen / Registreren
 vote-yes = Ja
 vote-no = Nein
 datasets = Datensätze
-languages = Sprachen
+languages = Varianten
 about = Über
 partner = Partner
 submit-form-action = Absenden
@@ -74,8 +74,8 @@ shortcut-rerecord-toggle-label = Aufzeichnung wiederholen
 shortcut-discard-ongoing-recording = ESC
 shortcut-discard-ongoing-recording-label = Laufende Aufzeichnung verwerfen
 shortcut-submit = Eingabe
-shortcut-submit-label = Aufzeichnungen übertragen
-request-language-text = Ihre Sprache wird bei Common Voice noch nicht aufgeführt? Da lässt sich was machen!
+shortcut-submit-label = Voorgelezen zinnen opslaan
+request-language-text = Ziet u uw taal nog niet op Praoten?
 request-language-button = Anfrage schicken
 
 ## Listen Shortcuts
