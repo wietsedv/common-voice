@@ -32,6 +32,34 @@ De laatste stap is `APPLICATION -- Maintenance complete`.
 - Database: `/home/martijnwieling/common-voice/data/mysql`
 - Audio bestanden: `/mnt/blockstorage/praoten/storage`
 
+## Staging
+
+Naast productie kan op dezelfde server een losstaande staging-omgeving draaien met de `develop` branch. Staging heeft een eigen database, audio-opslag, Redis en containers (`staging-web`, `staging-db`, `staging-storage`, `staging-redis`) en raakt productie niet.
+
+Staging draait in `~/common-voice-staging` en is bereikbaar op https://dev.praoten.nl en https://de.dev.praoten.nl (en dezelfde namen onder proaten.nl). nginx stuurt die door naar poort 9100 (productie: 9000); de configuratie staat in `/etc/nginx/sites-available/dev.praoten.nl`.
+
+Staging opnieuw opzetten (in een **eigen map**, niet in de productiemap):
+
+```bash
+git clone -b develop https://github.com/wietsedv/common-voice.git ~/common-voice-staging
+cd ~/common-voice-staging
+cp ../common-voice/.env-local-docker .env-staging
+echo 'CV_PUBLIC_URL="https://dev.praoten.nl"' >> .env-staging
+docker compose -f docker-compose-staging.yaml up -d
+docker logs -f staging-web
+```
+
+`CV_PUBLIC_URL` zorgt dat audio van staging uit de staging-opslag komt in plaats van uit productie. Staging gebruikt verder dezelfde e-mail- en login-instellingen (`CV_EMAIL_*`, `CV_FXA_*`) als productie. Inloggen op staging werkt pas als `https://dev.praoten.nl/callback` (en de andere staging-namen) zijn toegevoegd aan de "Allowed Callback URLs" in Auth0.
+
+Optioneel: `STAGING_PORT=9200` om een andere poort te gebruiken, of `STAGING_STORAGE_DIR=/mnt/blockstorage/praoten/storage-staging` om de audio van staging op de blockstorage te zetten (nooit naar de productiemap laten wijzen).
+
+Updaten werkt hetzelfde als productie, maar dan in `~/common-voice-staging`:
+
+```bash
+git pull
+docker compose -f docker-compose-staging.yaml restart web
+```
+
 
 ## Leaderboard
 

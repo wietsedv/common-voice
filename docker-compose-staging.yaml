@@ -1,0 +1,103 @@
+# Staging stack. Runs on the same server as production, fully separate from it.
+#
+# Must be run from its OWN checkout (the web container mounts the whole repo,
+# including node_modules, build output and the .env file):
+#
+#   git clone -b develop git@github.com:wietsedv/common-voice.git ~/common-voice-staging
+#   cd ~/common-voice-staging
+#   cp ../common-voice/.env-local-docker .env-staging   # then edit, see README
+#   docker compose -f docker-compose-staging.yaml up -d
+#
+# What keeps it apart from production:
+# - compose project name `praoten-staging` -> own network, images and build cache
+# - `staging-*` container names (production uses db, redis, storage, web, bundler)
+# - web on host port 9100 (production: 9000), bound to localhost only
+# - own MySQL data, audio storage, yarn cache and env file
+#
+# Service names (db, redis, storage) are kept the same as production on purpose:
+# the app config and docker/prepare_storage.sh refer to them by those names, and
+# they only resolve inside this project's own network.
+
+name: praoten-staging
+
+services:
+  db:
+    image: mysql:8.0.31
+    networks:
+      - voice-web
+    container_name: staging-db
+    restart: unless-stopped
+    volumes:
+      - ./data/mysql:/var/lib/mysql
+    environment:
+      - MYSQL_DATABASE=voiceweb
+      - MYSQL_USER=voicecommons
+      - MYSQL_PASSWORD=voicecommons
+      - MYSQL_ROOT_PASSWORD=voicewebroot
+    command: mysqld --sql_mode="STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"
+  redis:
+    image: redis:alpine
+    container_name: staging-redis
+    restart: unless-stopped
+    networks:
+      - voice-web
+  storage:
+    image: fsouza/fake-gcs-server:1.54
+    container_name: staging-storage
+    restart: unless-stopped
+    networks:
+      - voice-web
+    volumes:
+      # Never point this at production's /mnt/blockstorage/praoten/storage.
+      - ${STAGING_STORAGE_DIR:-./data/storage}:/storage
+    command:
+      [
+        '-scheme',
+        'http',
+        '-port',
+        '8080',
+        '-external-url',
+        'http://storage:8080',
+        '-backend',
+        'filesystem',
+      ]
+  bundler:
+    build:
+      context: ./bundler
+      dockerfile: Dockerfile
+    container_name: staging-bundler
+    user: '${UID:-1000}:${GID:-1000}'
+    links:
+      - db
+      - redis
+      - storage
+    volumes:
+      - ./bundler:/home/node/code
+    networks:
+      - voice-web
+    command: bash -c "npm ci && npm run build && npm start"
+  web:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: staging-web
+    restart: unless-stopped
+    user: '${UID:-1000}:${GID:-1000}'
+    links:
+      - db
+      - redis
+      - storage
+    volumes:
+      - .:/code
+      - ./yarn_cache:/yarn_cache
+    environment:
+      - DOTENV_CONFIG_PATH=/code/.env-staging
+      - YARN_CACHE_FOLDER=/yarn_cache
+    networks:
+      - voice-web
+    ports:
+      - 127.0.0.1:${STAGING_PORT:-9100}:9000
+    command: bash -c "/code/docker/wait-for-it.sh storage:8080 -- /code/docker/prepare_storage.sh && yarn --frozen-lockfile && yarn build && yarn start:prod"
+
+networks:
+  voice-web:
