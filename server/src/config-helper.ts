@@ -44,6 +44,7 @@ export type CommonVoiceConfig = {
   JWT_KEY: string
   AWS_SES_CONFIG: SESClientConfig
   STORAGE_LOCAL_DEVELOPMENT_ENDPOINT: string
+  PUBLIC_URL: string
   GCP_CREDENTIALS: object
   ADMIN_EMAILS: string
   FXA: {
@@ -106,6 +107,8 @@ const BASE_CONFIG: CommonVoiceConfig = {
     'CV_STORAGE_LOCAL_DEVELOPMENT_ENDPOINT',
     'http://localhost:8080'
   ),
+  // Public base URL of this deployment, used for links to stored files.
+  PUBLIC_URL: configEntry('CV_PUBLIC_URL', 'https://praoten.nl'),
   GCP_CREDENTIALS: configEntry('CV_GCP_CREDENTIALS', {}, castJson),
   FXA: {
     DOMAIN: configEntry('CV_FXA_DOMAIN', ''),

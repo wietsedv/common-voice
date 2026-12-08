@@ -34,6 +34,7 @@ const SOURCES = {
     '*.paypal.com',
   ],
   'media-src': [
+    "'self'",
     'data:',
     'blob:',
     'https://praoten.nl',
@@ -115,8 +116,14 @@ const SOURCES = {
 }
 
 function getCSPHeaderValue() {
-  const { PROD } = getConfig()
+  const { PROD, PUBLIC_URL } = getConfig()
   const localhostURLs = 'http://localhost:*'
+
+  // Stored files (audio) are served from PUBLIC_URL, which differs per
+  // deployment (e.g. staging on dev.praoten.nl).
+  if (!SOURCES['media-src'].includes(PUBLIC_URL)) {
+    SOURCES['media-src'].push(PUBLIC_URL)
+  }
 
   /*
     default to production mode to make sure we
