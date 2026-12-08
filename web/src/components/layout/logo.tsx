@@ -2,6 +2,7 @@ import * as React from 'react';
 import { LocaleLink, useLocale, useNativeLocaleNames } from '../locale-helpers';
 
 import LogoImage from '../ui/logo-image/logo-image';
+import { isInterfaceLocale } from '../../services/localization';
 
 interface Props {
   isReverse?: boolean;
@@ -14,7 +15,7 @@ const Logo = ({ isReverse }: Props) => {
   return (
     <LocaleLink className="Logo" to="">
       <LogoImage isReverse={isReverse} />
-      {locale !== "nl" ? <h3>{nativeNames[locale]}</h3> : ""}
+      {!isInterfaceLocale(locale) ? <h3>{nativeNames[locale]}</h3> : ""}
     </LocaleLink>
   );
 };

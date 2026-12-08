@@ -34,6 +34,7 @@ import Nav from "./nav/nav";
 import { SecondaryNav } from "./nav/secondary-nav";
 import NonProductionBanner from "./non-production-banner";
 import UserMenu from "./user-menu";
+import { isInterfaceLocale } from "../../services/localization";
 
 interface PropsFromState {
 	locale: Locale.State;
@@ -239,7 +240,7 @@ class Layout extends React.PureComponent<LayoutProps, LayoutState> {
 								/>
 							)}
 							<Logo />
-							{locale !== "nl" ? (
+							{!isInterfaceLocale(locale) ? (
 								<Nav
 									id="main-nav"
 									shouldExpandNavItems={
@@ -275,7 +276,7 @@ class Layout extends React.PureComponent<LayoutProps, LayoutState> {
 									</Tooltip>
 								</>
 							)}
-							{locale !== "nl" && (
+							{!isInterfaceLocale(locale) && (
 								<LocalizationSelectComplex
 									locale={locale}
 									userLanguages={

@@ -10,6 +10,7 @@ import {
 import type { Locale } from "../stores/locale";
 import type StateTree from "../stores/tree";
 import { useTypedSelector } from "../stores/tree";
+import { isInterfaceLocale } from "../services/localization";
 
 export interface LocalePropsFromState {
 	locale: Locale.State;
@@ -102,7 +103,7 @@ export function useNativeNameAvailableLocales() {
 		.sort((localeA, localeB) => {
 			return localeA.name.localeCompare(localeB.name);
 		})
-		.filter(({ code }) => code !== "nl");
+		.filter(({ code }) => !isInterfaceLocale(code));
 }
 
 export const LocaleLink: any = localeConnector(

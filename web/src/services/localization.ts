@@ -15,6 +15,14 @@ export function getDefaultLocale(hostname: string): string {
 
 export const DEFAULT_LOCALE = getDefaultLocale(window.location.hostname);
 
+// Locales that are only interface languages. All other locale codes in the
+// URL are dialect variants that people contribute to.
+export const INTERFACE_LOCALES = ['nl', 'de'];
+
+export function isInterfaceLocale(locale: string): boolean {
+  return INTERFACE_LOCALES.includes(locale);
+}
+
 export function negotiateLocales(
   locales: ReadonlyArray<string>,
   availableLocales: ReadonlyArray<string>
